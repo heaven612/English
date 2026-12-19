@@ -16,5 +16,5 @@ python3 -m http.server 8000   # rồi mở http://localhost:8000
 Không cần build; có thể đưa lên GitHub Pages. Dùng Chrome/Edge để nghe giọng đọc và chấm điểm phần nói. Tiến độ lưu trong trình duyệt của bé (localStorage).
 
 ## Dữ liệu
-`data/exam.js` được tạo tự động từ các file PDF (Mock Test 1, 2, 4, 5 – 240 câu). File "Mock Test 3" đã gửi trùng nội dung Mock Test 2 nên chưa đưa vào.
+`data/exam.js` được tạo tự động từ các file PDF (Mock Test 1, 2, 4, 5 – 240 câu). Bộ gồm 4 đề (không có Mock Test 3: file gửi trùng Mock Test 2).
 Thêm đề mới: thêm một phần tử vào `window.EXAM` theo cùng cấu trúc rồi thêm vào `WORLDS` trong `js/app.js`.

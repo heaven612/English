@@ -179,8 +179,6 @@ function home() {
   <h2>🗺️ Bản đồ phiêu lưu</h2>
   <div class="worlds">
     ${world(EXAM[0])}${world(EXAM[1])}
-    <div class="world locked"><span class="wem">🔒</span><h3>Mock Test 3</h3>
-      <p class="tip" style="color:inherit;margin:.3em 0 0">File Mock Test 3 bạn gửi trùng nội dung Mock Test 2, nên mình chưa đưa vào. Gửi lại đề đúng, màn này sẽ mở.</p></div>
     ${world(EXAM[2])}${world(EXAM[3])}
   </div>
   <p class="note">💡 Dùng <b>Google Chrome</b> hoặc <b>Edge</b> để nghe giọng đọc và chấm điểm phần nói. Nhớ bấm "Cho phép" micro nhé!</p>`;
