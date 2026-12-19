@@ -100,3 +100,55 @@ h1,h2,h3{margin:.2em 0}
 #confetti span{position:absolute;top:-40px;font-size:28px;animation:fall linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:.9}}
 @media (max-width:520px){body{font-size:16px}.hero .owl{font-size:60px}}
+
+/* ===== Bản dành cho đề thi vào lớp 6 ===== */
+.bgfx span{position:fixed;font-size:42px;opacity:.18;animation:drift 18s linear infinite;z-index:0;pointer-events:none}
+.bgfx span:nth-child(1){top:12%;left:-60px}.bgfx span:nth-child(2){top:35%;left:-60px;animation-delay:-6s;font-size:30px}
+.bgfx span:nth-child(3){top:60%;left:-60px;animation-delay:-11s}.bgfx span:nth-child(4){top:80%;left:-60px;animation-delay:-3s;font-size:56px}
+.bgfx span:nth-child(5){top:22%;left:-60px;animation-delay:-14s;font-size:26px}
+@keyframes drift{to{transform:translateX(115vw)}}
+main,.top{position:relative;z-index:1}
+.top{position:sticky}
+.worlds{display:grid;gap:16px}
+.world{border-radius:var(--radius);padding:16px 18px;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.world h3{margin:0;font-size:1.25rem}
+.world .wem{position:absolute;right:12px;top:-6px;font-size:84px;opacity:.28}
+.world.locked{background:#c9ccdb!important;color:#5d5f78}
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px;position:relative}
+.lvl{background:rgba(255,255,255,.95);color:var(--ink);border-radius:16px;padding:10px 12px;text-align:left;
+  box-shadow:0 4px 0 rgba(0,0,0,.15);display:flex;flex-direction:column;gap:2px}
+.lvl b{font-size:.95rem}.lvl small{color:var(--muted);font-size:.78rem}
+.lvl.done{background:#e6fbef}
+.lvl.next{outline:4px solid #ffd54a;animation:pulse 1.6s infinite}
+.btn.sm{padding:8px 14px;font-size:.9rem;box-shadow:0 3px 0 #2f6fd8}
+.topic{display:inline-block;background:#e8f0ff;color:#2f5fc4;border-radius:99px;padding:3px 12px;font-size:.78rem;font-weight:800}
+.qtitle{font-weight:900;color:var(--purple);margin:6px 0 2px}
+.qtext{font-size:clamp(1.15rem,3.6vw,1.45rem);font-weight:800;line-height:1.5;margin:10px 0}
+.blank{display:inline-block;min-width:70px;border-bottom:4px solid var(--orange);color:var(--orange);text-align:center}
+.opts.list{grid-template-columns:1fr}
+.opts.two{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.opt.txt{text-align:left;display:flex;gap:10px;align-items:center;font-size:1.05rem}
+.opt .lt{background:#eef1ff;border-radius:50%;width:30px;height:30px;flex:none;display:grid;place-items:center;font-weight:900;color:var(--purple)}
+.opt.word{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:1.2rem}
+.opt .spk{background:#eef1ff;border-radius:50%;width:38px;height:38px;flex:none}
+.opt u{text-decoration:none;background:#ffe9a8;border-bottom:3px solid var(--orange);border-radius:4px;padding:0 1px}
+.expl{text-align:left;background:#f4f7ff;border-left:6px solid var(--blue);border-radius:14px;padding:12px 16px;margin-top:14px;font-size:.98rem;line-height:1.55;font-weight:600}
+.expl b{color:var(--purple)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:52px;padding:10px;border-radius:16px}
+.tray{background:#f1f3fb}
+.slot{background:#fff;border:3px dashed #c8cdee;min-height:84px;align-content:flex-start;justify-content:flex-start}
+.slot.ok{border-color:var(--green);background:#e8fbf0}.slot.no{border-color:var(--red);animation:shake .35s}
+.chip-w{background:#fff;border:3px solid #cfd5f5;border-radius:12px;padding:6px 12px;font-weight:800;font-size:1.05rem;box-shadow:0 3px 0 #cfd5f5}
+.chip-w:active{transform:translateY(2px)}
+.chip-w.used{opacity:.25;pointer-events:none}
+.passage{text-align:left;background:#fffdf3;border:3px solid #ffe6a3;border-radius:18px;padding:14px 18px;margin-bottom:16px;line-height:1.65;font-size:1rem}
+.passage summary{cursor:pointer;font-weight:900;color:var(--orange);margin-bottom:6px}
+.passage p{margin:.5em 0}.passage p.say{background:#ffe9a8;border-radius:8px}
+.passage .vi{color:#5d5f78;border-top:2px dashed #ffe6a3;margin-top:8px;padding-top:8px}
+.world-banner{font-size:64px}
+.miss{display:flex;gap:10px;text-align:left;padding:10px 0;border-bottom:2px dashed #e6e8f8}
+.miss:last-child{border:0}
+.tip{font-size:.85rem;color:var(--muted)}
+.mic.sm{width:80px;height:80px;font-size:34px}
+.owl-say{display:flex;gap:10px;align-items:center;justify-content:center;font-weight:800}
+.owl-say i{font-size:40px;font-style:normal}
